@@ -9,9 +9,27 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?logo=anthropic&logoColor=white)
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 ## Overview
 
 A knowledge-base proof of concept needed a local corpus of public product and training videos to transcribe and index. Downloading a playlist one video at a time from the command line is tedious, and command-line tools are not friendly for non-developers. So this is a one-window app: paste a playlist link and walk away. The finished files land in a folder, one subfolder per playlist, ready for transcription (see [video-transcriber](https://github.com/Ark310/video-transcriber)).
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+A knowledge-base proof of concept needed a local corpus of public product and training videos. Downloading playlists one video at a time from the command line was slow and unfriendly. So I built a one-window app: paste a playlist link and walk away.
+
+## 📈 Impact
+
+- Collected the video corpus for the knowledge-base POC, ready for local transcription with [video-transcriber](https://github.com/Ark310/video-transcriber).
+- Flat extraction turns a whole playlist into one queue row per video in seconds, and those videos then download one by one with pause, resume and stop.
+- **5** quality presets (up to best available, or MP3) and cookies from **4** browsers, in a single Python file. ffmpeg needs no setup.
+
+`single file` · `playlist → queue`
+<!-- showcase:why-impact:end -->
 
 ## Features
 
@@ -89,6 +107,14 @@ Download only videos you own, that are licensed for download, or that you have p
 ## License
 
 MIT, see [LICENSE](LICENSE). yt-dlp is released under the Unlicense, and ffmpeg is LGPL/GPL.
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+
+**Related projects:** [Video Transcriber](https://github.com/Ark310/video-transcriber) · [Read AI Meeting Downloader](https://github.com/Ark310/readai-meeting-downloader) · [Enterprise Knowledge Platform](https://github.com/Ark310/enterprise-knowledge-platform)
+<!-- showcase:footer:end -->
 
 ## Author
 
